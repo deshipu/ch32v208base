@@ -1,5 +1,3 @@
-#define CH32V20x_D8W             /* CH32V208 */
-
 #include "debug.h"
 
 int main(void) {
